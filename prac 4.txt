@@ -1,0 +1,94 @@
+A]Making a Map, Working with Attributes, Importing Spreadsheets or CSV files Using Plugins, 
+Searching and Downloading OpenStreetMap Data
+Ans)
+
+Add the layer from layer -> Add layer -> Add vector layer
+
+Then select the file IND_adm1.shp
+
+Then you will get following output 
+
+Now go to properties of added shp file 
+
+Then go to symbology  and change the filler color to blank white
+
+Then add another vector layer Maharashtra_ administrator.shp
+
+similarly add layers of Maharashtra_Coastline.shp, Maharashra_water.shp, Maharashtra_highway.shp… then you get this output in project
+
+Then to show label of Maharashra_water.shp
+
+Go to lables change it to single lables
+
+Then you will get this output in project
+
+Then go to New Print Layout and give the name to layout
+
+Then you will get with this output and then go to add items and then click on add map option
+
+Select the area you need to show the map on the canvas (imp note – before creating layer you need to zoom in the actual layout which you want to create a map for)
+
+Then add item -> add picture to add the picture 
+
+Then output
+
+Now add label throw add items
+Then you will get output
+
+You will also have these options in label Item properties to change the font size color of label
+
+Then output
+
+Then to add iso format of current date
+
+Then output
+
+Now add item -> Add North Arrow (Add the North Arrow)
+
+The output you will get
+
+Then Add Scale Bar and Add legend 
+
+Output after adding add scale bar 
+
+Then you will get output after adding add legend 
+
+
+Importing Spreadsheets or CSV files 
+
+First go to layers -> Add layer -> add delimited Text Layer
+
+
+Then add the file and select the point coordinates x field : location.longitude and
+ y field : location.latitude
+
+OUTPUT
+
+Plugins And Searching and Downloading OpenStreetMap Data 
+
+
+Go to manage and Install plugins
+
+Install the plugins from Not Installed osm place search, Quickmap search, Quick osm
+
+Now after Installing Web -> QuickMapServices -> OSM -> OSM Standard
+
+Then a layer will be added in the project
+
+Then go to plugins -> OSM Place Search -> OSM place search to open the OSM place search 
+
+Then you will face with the interface in GUI and then enter your preferred area
+
+When you select the area after entering region it will highlight like below
+
+Then after that click on this icon
+
+Then save the layer which you separated by going to layers -> save as
+
+So, you will get this interface 
+
+Now Change format ESPI Shapefile give a name to the file and CRS to WGS 84
+
+And after that you will get Output
+OUTPUT
+

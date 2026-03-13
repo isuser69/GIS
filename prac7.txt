@@ -1,0 +1,63 @@
+A]Georeferencing Topo Sheets and Scanned Maps, Georeferencing Aerial Imagery, Digitizing Map Data
+Ans)
+A.	Georeferencing Topo Sheets and Scanned Maps
+Step 1: open new project 
+ 
+
+Step 2: search Maharastra in OSM place search
+ 
+Output
+
+Step 3: Layer->Georeferencer
+
+Step 4: File->Open Raster…
+
+Step 5: Select maha.jpg image 
+
+Step 6: setting->Transformation Settings
+
+Step 8: Transformation type (Thin Plate Spline)->Target CRS(WGS-84)->Resampling Method (Nearest Neighbour)
+
+
+B.	Georeferencing Aerial Imagery
+          Step 9: Select point -> to enter X,Y coordinates click on from map canvas
+
+Step 10: after selecting point
+
+Step 11: After selecting all point->start the georeferencing
+
+Step 12: Right click on layer-> decrease transparency 
+
+Result:
+
+Step 13: Layer->Add layer->Add raster layer
+
+Step 14: Raster Dataset (BX24_GeoTifv1-02-clip.tif)->add
+
+Output:
+
+Step 15: Layer->Create layer->New SpatiaLite Layer
+
+Step 16: Database (create one folder of extension .sqlite)->Layer name (anything you want)->Geometry type (Polygon) ->add fields like id and name->ok
+
+Step 17: select the area and give value for fields like id and name
+
+Output:
+
+Step 18: Repeat step 15-17 for all polygons
+
+Step 19: Database (create one folder of extension .sqlite)->Layer name (anything you want)->Geometry type (Line) ->add fields like id and name->ok
+
+Step 20: select the area and give value for fields like id and name
+ 
+Output:
+
+Step 21: Repeat step 19-20 for all Line layers
+
+Step 22: Database (create one folder of extension .sqlite)->Layer name (anything you want)->Geometry type (Point) ->add fields like id and name->ok
+
+Step 23: select the area and give value for fields like id and name
+           
+Output:
+           
+Step 24: Repeat step 22-23 for all Points
